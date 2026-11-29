@@ -9,8 +9,19 @@ body {
 
 main {
     background-color: white;
-    width: 500px;
+    border-radius: 10px;
+    width: 560px;
     margin: auto;
     padding: 10px;
     box-shadow: 3px 3px 5px black;
+}
+
+img.lado {
+    float: right;
+    
+}
+
+h1 {
+    text-align: center;
+    font-size: 30px;
 }
